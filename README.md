@@ -30,7 +30,7 @@ Traditional systems process camera and LiDAR data **separately**, which can limi
 ## 🏗️ System Architecture
 
 <p align="center">
-  <img src="Block_diagram.jpg" alt="System Architecture" width="900">
+  <img src="images/Block_diagram.jpg" alt="System Architecture" width="700">
 </p>
  
 ### 🔧 Hardware Flow
@@ -102,11 +102,11 @@ Traditional systems process camera and LiDAR data **separately**, which can limi
 ## Output
 
 <p align="center">
-  <img src="images/Output_1.png" alt="System Output" width="700">
+  <img src="images/Output_1.png" alt="System Output" width="500">
 </p>
 
 <p align="center">
-  <img src="images/Output_2.png" alt="System Output" width="700">
+  <img src="images/Output_2.png" alt="System Output" width="500">
 </p>
 
 ---
