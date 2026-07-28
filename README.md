@@ -3,7 +3,7 @@
 
 ---
 
-# 📌 Project Overview
+## 📌 Project Overview
 
 This project implements a real-time **sensor fusion** system that integrates image data from the **OV7670 camera** and depth data from the **VL53L0X LiDAR** sensor. It enhances object detection accuracy by fusing visual and distance inputs using a modified **YOLOv5** model.
 
@@ -27,7 +27,7 @@ Traditional systems process camera and LiDAR data **separately**, which can limi
 
 ---
 
-# 🏗️ System Architecture
+## 🏗️ System Architecture
 
 <p align="center">
   <img src="Block_diagram.jpg" alt="System Architecture" width="900">
@@ -91,7 +91,7 @@ Traditional systems process camera and LiDAR data **separately**, which can limi
 
 ---
 
-# 📸 Output Images
+## 📸 Output Images
 
 ## Hardware Setup
 
@@ -102,11 +102,11 @@ Traditional systems process camera and LiDAR data **separately**, which can limi
 ## Output
 
 <p align="center">
-  <img src="images/output_1.png" alt="System Output" width="700">
+  <img src="images/Output_1.png" alt="System Output" width="700">
 </p>
 
 <p align="center">
-  <img src="images/output_2.png" alt="System Output" width="700">
+  <img src="images/Output_2.png" alt="System Output" width="700">
 </p>
 
 ---
